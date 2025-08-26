@@ -1,0 +1,151 @@
+* {
+}
+body {
+	background-color: rgb(245, 245, 245);
+}
+.attribution {
+	font-size: 11px;
+	text-align: center;
+}
+.attribution a {
+	color: hsl(228, 45%, 44%);
+}
+.container {
+	display: grid;
+	overflow: hidden;
+	grid-template-rows: repeat(10, 70px);
+	grid-template-columns: repeat(12, 100px);
+	justify-content: center;
+	gap: 20px;
+	grid-template-areas:
+		'item1  item1  item1  item3  item3  item3  item3  item3  item3  item4  item4  item4'
+		'item1  item1  item1  item3  item3  item3  item3  item3  item3  item4  item4  item4'
+		'item1  item1  item1  item3  item3  item3  item3  item3  item3  item4  item4  item4'
+		'item1  item1  item1  item3  item3  item3  item3  item3  item3  item4  item4  item4'
+		'item1  item1  item1  item7  item7  item7  item8  item8  item8  item4  item4  item4'
+		'item2  item2  item2  item7  item7  item7  item8  item8  item8  item4  item4  item4'
+		'item2  item2  item2  item7  item7  item7  item8  item8  item8  item4  item4  item4'
+		'item2  item2  item2  item6  item6  item6  item5  item5  item5  item5  item5  item5'
+		'item2  item2  item2  item6  item6  item6  item5  item5  item5  item5  item5  item5'
+		'item2  item2  item2  item6  item6  item6  item5  item5  item5  item5  item5  item5';
+}
+.item1 {
+	grid-area: item1;
+	background-color: rgb(249, 238, 226);
+	background-image: url(assets/images/illustration-create-post.webp);
+	background-repeat: no-repeat;
+	background-position: bottom;
+	background-size: 50% 20%;
+	background-position: 30% 75%;
+}
+.item2 {
+	grid-area: item2;
+	background-color: rgb(255, 205, 106);
+	background-image: url(assets/images/illustration-ai-content.webp);
+	background-repeat: no-repeat;
+	background-size: 250px 250px;
+	background-position: 60% 80%;
+}
+.item3 {
+	grid-area: item3;
+	background-color: rgb(118, 81, 221);
+	background-image: url(assets/images/illustration-five-stars.webp);
+	background-repeat: no-repeat;
+	background-position: 50% 70%;
+	background-size: 30% 10%;
+}
+.item4 {
+	grid-area: item4;
+	background-image: url(assets/images/illustration-schedule-posts.webp);
+	background-size: 350px 350px;
+	background-repeat: no-repeat;
+	background-position: -400% 50%;
+	background-color: rgb(221, 209, 252);
+}
+.item5 {
+	grid-area: item5;
+	background-color: rgb(118, 81, 221);
+	background-image: url(assets/images/illustration-grow-followers.webp);
+	background-repeat: no-repeat;
+	background-size: 270px 240px;
+	background-position: 10%;
+}
+.item6 {
+	grid-area: item6;
+	background-color: rgb(255, 255, 255);
+	background-image: url(assets/images/illustration-audience-growth.webp);
+	background-repeat: no-repeat;
+	background-size: 300px 100px;
+	background-position: 50% 80%;
+}
+.item7 {
+	grid-area: item7;
+	background-image: url(assets/images/illustration-multiple-platforms.webp);
+	background-repeat: no-repeat;
+	background-size: 450px 100px;
+	background-color: rgb(255, 255, 255);
+}
+.item8 {
+	grid-area: item8;
+	background-color: rgb(255, 204, 108);
+	background-image: url(assets/images/illustration-consistent-schedule.webp);
+	background-size: 300px 200px;
+	background-repeat: no-repeat;
+	background-position: 50% 280%;
+}
+.radiusBoxe {
+	border-radius: 20px;
+	padding: 20px;
+	box-sizing: border-box;
+}
+.item4-h1 {
+	padding-left: 8%;
+}
+.item4-p {
+	padding-top: 115%;
+	font-size: 22px;
+	width: 200px;
+	padding-left: 8%;
+}
+.item7-h1 {
+	padding-top: 18%;
+	font-size: 32px;
+}
+.item5-h1 {
+	padding: 2% 0% 0% 50%;
+	font-size: 42px;
+	color: white;
+	line-height: 0.9;
+}
+.item3-h1 {
+	color: white;
+	font-size: 60px;
+	text-align: center;
+}
+.item1-h1 {
+	font-size: 50px;
+	padding-left: 10%;
+	line-height: 0.9;
+}
+.item3-p {
+	color: white;
+	text-align: center;
+	padding-top: 20px;
+	font-size: 25px;
+}
+.item2-h1 {
+	font-size: 40px;
+	line-height: 0.85;
+	margin: 0;
+	padding-left: 10%;
+}
+.item6-p {
+	font-size: 25px;
+	margin: 0;
+}
+.item8-p {
+	font-size: 40px;
+	font-weight: bold;
+	margin: 0;
+	line-height: 0.8;
+}
